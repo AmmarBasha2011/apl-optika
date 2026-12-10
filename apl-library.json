@@ -3,7 +3,7 @@
  "package": "optika",
  "version": "1.0.0",
  "title": "مكتبة optika للغة APL",
- "description": "مكتبة optika للغة APL. كلمات عربية للغة APL تلف حزمة optika.",
+ "description": "محاكاة الأنظمة البصرية بأسماء عربية: الأشعة والمواد والمكوّنات.",
  "entry": "optika_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
